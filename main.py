@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Midnight Honey-Chilli Crunch Toast — make.fun entry.
 
+Revised entry for the midnight-toast recipe contest: one slice, four pantry ingredients, five minutes.
 Writes one short toast recipe to /output/entry.txt.
 One slice of bread, exactly four pantry ingredients, toaster + knife only.
 Deterministic, standard library only, no network.
